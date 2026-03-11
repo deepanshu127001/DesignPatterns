@@ -1,0 +1,2 @@
+/Library/Developer/CommandLineTools/usr/bin/ar qc libstrategy_lib.a CMakeFiles/strategy_lib.dir/src/ProductCatalog.cpp.o CMakeFiles/strategy_lib.dir/src/SortByName.cpp.o CMakeFiles/strategy_lib.dir/src/SortByPrice.cpp.o CMakeFiles/strategy_lib.dir/src/SortByRating.cpp.o
+/Library/Developer/CommandLineTools/usr/bin/ranlib libstrategy_lib.a
